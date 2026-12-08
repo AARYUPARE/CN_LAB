@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class NRZEncoding {
+public class unipolarpolar {
 
     static Scanner sc = new Scanner(System.in);
 
